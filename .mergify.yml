@@ -1,0 +1,12 @@
+merge_protections_settings:
+  auto_merge_conditions:
+    - "-files ~= ^(?!docs/)"
+queue_rules:
+  - name: default
+    queue_conditions:
+      - base = main
+    merge_method: merge
+  - name: develop
+    queue_conditions:
+      - base = develop
+    merge_method: merge
